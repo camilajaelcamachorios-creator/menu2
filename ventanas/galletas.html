@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MIELI'S — Galletas</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  
+  body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 16px;
+    text-align: center;
+    background: #fffafc; 
+  }
+  header{ margin-bottom: 16px; }
+  h1{ margin: 8px 0 4px; }
+  .sub{ margin: 0 0 16px; color: #555; }
+
+  
+  .btn{
+    display: inline-block;
+    padding: 8px 12px;
+    background: #ffd1dc;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 14px;
+  }
+  .btn:hover{ background:#ffc0cb; }
+
+  
+  .wrap{ max-width: 1000px; margin: 0 auto; }
+  table{
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border: 3px solid pink;
+  }
+  th, td{
+    border: 1px solid #cfd8e3;
+    padding: 10px;
+    text-align: left;
+    vertical-align: middle;
+  }
+  th{ background: #add8e6; }
+  .head{ background: pink; font-weight: bold; text-align: center; }
+
+  
+  .foto{
+    width: 120px;   
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    display: block;
+  }
+
+  
+  .precio{
+    font-weight: bold;
+    background: #fff0f5; 
+    padding: 4px 8px;
+    display: inline-block;
+    border: 1px solid #f7b6cc;
+    border-radius: 4px;
+  }
+
+  footer{ margin-top: 18px; font-size: 14px; color: #666; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Galletas</h1>
+  <p class="sub">Lista de precios con imágenes — MIELI'S</p>
+  
+  <a class="btn" href="../index.html">← Volver</a>
+
+</header>
+
+<div class="wrap">
+  <table>
+    <tr class="head">
+      <td colspan="5">LISTA DE PRECIOS</td>
+    </tr>
+    <tr>
+      <th>Imagen</th>
+      <th>Producto</th>
+      <th>Presentación</th>
+      <th>Descripción</th>
+      <th>Precio</th>
+    </tr>
+
+  
+    <tr>
+      <td>
+        <img class="foto" src="galletas/chispas.jpg" alt="Galleta de chispas">
+      </td>
+      <td>Galleta de Chispas</td>
+      <td>Unidad 60 g</td>
+      <td>Clásica con chispas de chocolate</td>
+      <td><span class="precio">10.00 BS</span></td>
+    </tr>
+    <tr>
+      <td>
+        <img class="foto" src="galletas/AVENA.JPG" alt="Galleta de avena y pasas">
+      </td>
+      <td>Avena &amp; Pasas</td>
+      <td>Unidad 65 g</td>
+      <td>Suave con toque de canela</td>
+      <td><span class="precio">8.00 BS</span></td>
+    </tr>
+    <tr>
+      <td>
+        <img class="foto" src="galletas/relleno.jpg" alt="Sándwich de galleta">
+      </td>
+      <td>Sándwich de Galleta</td>
+      <td>Pack x2</td>
+      <td>Relleno de crema de vainilla</td>
+      <td><span class="precio">10.00 BS</span></td>
+    </tr>
+    <tr>
+      <td>
+        <img class="foto" src="galletas/mantequuilla.jpg" alt="Galletas de mantequilla">
+      </td>
+      <td>Mantequilla</td>
+      <td>Caja 200 g</td>
+      <td>Tradicionales, receta casera</td>
+      <td><span class="precio">12.00 BS</span></td>
+    </tr>
+    
+    <tr>
+      <td colspan="5" style="text-align:center; background:#fff7fb;">
+        Promo tarde: 2x1 en “Chispas” de 17:00 a 18:00
+      </td>
+    </tr>
+  </table>
+</div>
+
+
+
+</body>
+</html>

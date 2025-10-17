@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MIELI'S — Helados</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  
+  body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 16px;
+    text-align: center;
+    background: #fffafc; 
+  }
+  header{ margin-bottom: 16px; }
+  h1{ margin: 8px 0 4px; }
+  .sub{ margin: 0 0 16px; color: #555; }
+
+  
+  .btn{
+    display: inline-block;
+    padding: 8px 12px;
+    background: #ffd1dc;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 14px;
+  }
+  .btn:hover{ background:#ffc0cb; }
+
+  
+  .wrap{ max-width: 1000px; margin: 0 auto; }
+  table{
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border: 3px solid pink;
+  }
+  th, td{
+    border: 1px solid #cfd8e3;
+    padding: 10px;
+    text-align: left;
+    vertical-align: middle;
+  }
+  th{ background: #add8e6; }
+  .head{ background: pink; font-weight: bold; text-align: center; }
+
+  
+  .foto{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    display: block;
+  }
+
+  
+  .precio{
+    font-weight: bold;
+    background: #fff0f5;
+    padding: 4px 8px;
+    display: inline-block;
+    border: 1px solid #f7b6cc;
+    border-radius: 4px;
+  }
+
+  footer{ margin-top: 18px; font-size: 14px; color: #666; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Helados</h1>
+  <p class="sub">Lista de precios — MIELI'S</p>
+  <a class="btn" href="../index.html">← Volver</a>
+
+</header>
+
+<div class="wrap">
+  <table>
+    <tr class="head">
+      <td colspan="5">LISTA DE PRECIOS</td>
+    </tr>
+    <tr>
+      <th>Imagen</th>
+      <th>Producto</th>
+      <th>Presentación</th>
+      <th>Descripción</th>
+      <th>Precio</th>
+    </tr>
+
+
+      <td><img class="foto" src="helado/vainilla.jpg" alt="Cono de vainilla"></td>
+      <td>Cono Vainilla</td>
+      <td>Unidad</td>
+      <td>Crema suave en cono clásico</td>
+      <td><span class="precio">5.00 BS</span></td>
+    </tr>
+    <tr>
+      <td><img class="foto" src="helado/sudan.jpg" alt="Sundae"></td>
+      <td>Sundae</td>
+      <td>Vaso 200 ml</td>
+      <td>Cobertura a elección (chocolate, fresa, caramelo)</td>
+      <td><span class="precio">9.00 BS</span></td>
+    </tr>
+    <tr>
+      <td><img class="foto" src="helado/banana.jpg" alt="Banana Split"></td>
+      <td>Banana Split</td>
+      <td>Plato</td>
+      <td>3 bochas + banana + toppings</td>
+      <td><span class="precio">12.00 BS</span></td>
+    </tr>
+    <tr>
+      <td><img class="foto" src="helado/milk.jpg" alt="Milkshake"></td>
+      <td>Milkshake</td>
+      <td>Vaso 350 ml</td>
+      <td>Vainilla/Chocolate/Fresa, crema batida</td>
+      <td><span class="precio">10.00 BS</span></td>
+    </tr>
+
+    <tr>
+      <td colspan="5" style="text-align:center; background:#fff7fb;">
+        Promo: Cono + Sundae a 15 (16:00-18:00)
+      </td>
+    </tr>
+  </table>
+</div>
+
+
+
+</body>
+</html>

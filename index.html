@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MIELI'S — Menú</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  
+  body{
+    margin: 0;
+    padding: 16px 0;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+
+    
+    background-image:
+      url("fondomar.jpg"),
+  
+      repeating-linear-gradient(to bottom,
+        rgba(0,0,0,0.06) 0px,
+        rgba(0,0,0,0.06) 1px,
+        transparent 1px,
+        transparent 40px
+      );
+    background-size: cover, auto;
+    background-position: center, top left;
+    background-attachment: fixed, scroll;
+
+    
+    background-color: #f7eddc;
+  }
+
+  
+  .panel{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px;
+    background: rgba(255,255,255,0.85);
+    border: 2px solid #e8c9a0;  
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  }
+
+  
+  h1{ margin: 10px 0 6px; font-size: 44px; }
+  .letra{ display:inline-block; padding:4px 8px; color:#fff; border-radius:6px; margin:0 2px; }
+  .c1{ background:#ff6fb5; } .c2{ background:#7c3aed; } .c3{ background:#10b981; }
+  .c4{ background:#fb7185; } .c5{ background:#f59e0b; color:#000; }
+  .apos{ color:#000; font-weight:bold; margin-left: 2px; }
+
+  
+  .sub{
+    margin: 0 0 12px;
+    color: #5b4636;
+    font-size: 14px;
+  }
+
+  
+  table{
+    border: 3px solid #e8c9a0;         
+    background: #fffefb;
+    width: 92%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.10);
+  }
+  th, td{ border: 1px solid #dec8ab; padding: 8px; }
+  tr.titulo{
+    background: #f2d7b6;               
+    color: #3a2d24;
+    font-weight: bold;
+  }
+  tr.sub{ background: #fdebcf; color:#3a2d24; }
+  img{
+    width:300px; height:200px;
+    object-fit:cover;
+    border-radius:6px;
+    border:1px solid #e5e7eb;
+  }
+
+  
+  .mini-btn{
+    display: inline-block;
+    margin: 8px 0;
+    padding: 8px 12px;
+    background: #ffe0a6;   
+    color: #3a2d24;
+    border: 2px solid #3a2d24;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  .mini-btn:hover{ background:#ffd487; }
+
+  audio{ display:none; }
+
+  
+  
+</style>
+</head>
+<body>
+
+<h1>
+  <span class="letra c1">M</span>
+  <span class="letra c2">I</span>
+  <span class="letra c3">E</span>
+  <span class="letra c4">L</span>
+  <span class="letra c5">I</span>
+  <span class="apos">'s</span>
+</h1>
+<p class="sub">— Selecciona tu sección favorita —</p>
+
+
+<audio id="musica" autoplay loop muted>
+  <source src="menu/fondo.mp3" type="audio/mpeg">
+</audio>
+
+<div class="panel">
+  
+  <table align="center">
+    <tr class="titulo"><td colspan="4" align="center">FAST FOOD</td></tr>
+    <tr class="sub">
+      <th>HAMBURGUESAS</th>
+      <th>PIZZA</th>
+      <th>POSTRES</th>
+      <th>CHICKENS</th>
+    </tr>
+    <tr>
+      <td><img src="menu/Hamburguesas.jpg" alt="Hamburguesas"></td>
+      <td><img src="menu/pizza.jpg" alt="Pizza"></td>
+      <td><img src="menu/postres.jpg" alt="Postres"></td>
+      <td><img src="menu/POLLO.jpg" alt="Pollo"></td>
+    </tr>
+    <tr>
+      <td><a class="mini-btn" href="ventanas/hamburguesas.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/pizzas.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/postres.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/chickens.html">Ingresar</a></td>
+    </tr>
+  </table>
+
+  
+  <table align="center">
+    <tr class="titulo"><td colspan="4" align="center">BEBIDAS</td></tr>
+    <tr class="sub">
+      <th>GASEOSAS</th>
+      <th>JUGOS</th>
+      <th>BEBIDAS CALIENTES</th>
+      <th>FRAPPES</th>
+    </tr>
+    <tr>
+      <td><img src="menu/soda.jpg" alt="Gaseosas"></td>
+      <td><img src="menu/jugos.jpg" alt="Jugos"></td>
+      <td><img src="menu/cafe.jpg" alt="Bebidas calientes"></td>
+      <td><img src="menu/frappes.jpg" alt="Frappes"></td>
+    </tr>
+    <tr>
+      <td><a class="mini-btn" href="ventanas/gaseosa.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/jugos.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/bebidas.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/frappes.html">Ingresar</a></td>
+    </tr>
+  </table>
+
+  
+  <table align="center">
+    <tr class="titulo"><td colspan="4" align="center">CONFITERIA</td></tr>
+    <tr class="sub">
+      <th>GALLETAS</th>
+      <th>DULCES</th>
+      <th>SALADOS</th>
+      <th>HELADOS</th>
+    </tr>
+    <tr>
+      <td><img src="menu/galletas.jpg" alt="Galletas"></td>
+      <td><img src="menu/dulce.jpg" alt="Dulces"></td>
+      <td><img src="menu/salado.jpg" alt="Salados"></td>
+      <td><img src="menu/helado.jpg" alt="Helados"></td>
+    </tr>
+    <tr>
+      <td><a class="mini-btn" href="ventanas/galletas.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/dulces.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/salados.html">Ingresar</a></td>
+      <td><a class="mini-btn" href="ventanas/helados.html">Ingresar</a></td>
+    </tr>
+  </table>
+</div>
+
+<script>
+  
+  document.body.addEventListener('click', function(){
+    var audio = document.getElementById('musica');
+    if(audio){ audio.muted = false; audio.play().catch(function(){}); }
+  }, { once: true });
+</script>
+
+</body>
+</html>

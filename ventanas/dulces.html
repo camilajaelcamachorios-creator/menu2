@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MIELI'S — Dulces</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  
+  body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 16px;
+    text-align: center;
+    background: #fffafc; 
+  }
+  header{ margin-bottom: 16px; }
+  h1{ margin: 8px 0 4px; }
+  .sub{ margin: 0 0 16px; color: #555; }
+
+  
+  .btn{
+    display: inline-block;
+    padding: 8px 12px;
+    background: #ffd1dc;
+    color: #000;
+    border: 2px solid #000;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-bottom: 14px;
+  }
+  .btn:hover{ background:#ffc0cb; }
+
+  
+  .wrap{ max-width: 1000px; margin: 0 auto; }
+  table{
+    width: 100%;
+    border-collapse: collapse;
+    background: #ffffff;
+    border: 3px solid pink;
+  }
+  th, td{
+    border: 1px solid #cfd8e3;
+    padding: 10px;
+    text-align: left;
+    vertical-align: middle;
+  }
+  th{ background: #add8e6; }
+  .head{ background: pink; font-weight: bold; text-align: center; }
+
+  
+  .foto{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    display: block;
+  }
+
+  
+  .precio{
+    font-weight: bold;
+    background: #fff0f5;
+    padding: 4px 8px;
+    display: inline-block;
+    border: 1px solid #f7b6cc;
+    border-radius: 4px;
+  }
+
+  footer{ margin-top: 18px; font-size: 14px; color: #666; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Dulces</h1>
+  <p class="sub">Lista de precios con imágenes — MIELI'S</p>
+  <a class="btn" href="../index.html">← Volver</a>
+
+</header>
+
+<div class="wrap">
+  <table>
+    <tr class="head">
+      <td colspan="5">LISTA DE PRECIOS</td>
+    </tr>
+    <tr>
+      <th>Imagen</th>
+      <th>Producto</th>
+      <th>Presentación</th>
+      <th>Descripción</th>
+      <th>Precio</th>
+    </tr>
+
+  
+    <tr>
+      <td><img class="foto" src="dulces/alfajor.jpg" alt="Alfajor"></td>
+      <td>Alfajor Clásico</td>
+      <td>Unidad 70 g</td>
+      <td>Relleno de dulce de leche, baño de chocolate</td>
+      <td><span class="precio">3.00 BS</span></td>
+    </tr>
+    <tr>
+      <td><img class="foto" src="dulces/brownie.jpg" alt="Brownie"></td>
+      <td>Brownie</td>
+      <td>Porción 80 g</td>
+      <td>Chocolate intenso, nueces opcionales</td>
+      <td><span class="precio">5.00 BS</span></td>
+    </tr>
+    <tr>
+      <td><img class="foto" src="dulces/cupcake.jpg" alt="Cupcake"></td>
+      <td>Cupcake Vainilla</td>
+      <td>Unidad</td>
+      <td>Glaseado suave, sprinkles</td>
+      <td><span class="precio">6.00 BS</span></td>
+    </tr>
+    <tr>
+      <td><img class="foto" src="dulces/trufa.jpg" alt="Trufa de chocolate"></td>
+      <td>Trufas de Chocolate</td>
+      <td>Pack x6</td>
+      <td>Cacao 70%, centro cremoso</td>
+      <td><span class="precio">10.00 BS</span></td>
+    </tr>
+    
+      <td colspan="5" style="text-align:center; background:#fff7fb;">
+        Promo: Cupcake + Trufa x2 a 12 BS(16:00-18:00)
+      </td>
+    </tr>
+  </table>
+</div>
+
+
+
+</body>
+</html>
